@@ -1,0 +1,24 @@
+# VisDrone Dataset YAML for OFSW-Net
+# Dataset location: /home/chandan/munna/datasets/
+
+path: /home/chandan/munna/datasets
+train: VisDrone2019-DET-train
+val: VisDrone2019-DET-val
+test: VisDrone2019-DET-test-dev
+
+# Classes (10 for VisDrone)
+nc: 10
+names: 
+  0: pedestrian
+  1: person
+  2: bicycle
+  3: car
+  4: van
+  5: truck
+  6: tricycle
+  7: awning-tricycle
+  8: bus
+  9: motor
+
+# Image counts
+# Train: 6,471 | Val: 548 | Test: 1,610

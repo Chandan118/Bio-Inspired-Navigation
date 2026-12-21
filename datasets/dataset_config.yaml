@@ -1,0 +1,34 @@
+# OFSW-Net Dataset Configuration
+# Update paths after downloading datasets
+
+# ===========================================
+# Dataset Paths - Update after download
+# ===========================================
+
+# VisDrone Dataset (Drone-based Object Detection)
+VISDRONE_ROOT: "/home/chandan/munna/datasets/VisDrone"
+VISDRONE_CONFIG: "VisDrone.yaml"
+
+# AI-TOD-v2.0 Dataset (Tiny Object Detection)
+AITOD_ROOT: "/home/chandan/munna/datasets/AI-TOD"
+AITOD_CONFIG: "AI-TOD.yaml"
+
+# CPLID Insulator Dataset (Power Line Inspection)
+CPLID_ROOT: "/home/chandan/munna/datasets/CPLID"
+CPLID_CONFIG: "CPLID.yaml"
+
+# ===========================================
+# Dataset Download URLs
+# ===========================================
+
+# VisDrone: https://github.com/VisDrone/VisDrone-Dataset
+# - train.zip (~2.5GB) - 10,209 images
+# - val.zip (~500MB) - 2,812 images  
+# - test-dev.zip (~500MB) - 1,666 images
+
+# AI-TOD: https://github.com/jwwangchn/AI-TOD
+# - 8,024 images at 800x800
+# - 14 categories of tiny objects
+
+# CPLID: https://github.com/VisDrone/VisDrone-Dataset (insulator subset)
+# - ~1200 insulator defect images

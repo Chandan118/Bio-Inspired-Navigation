@@ -1,0 +1,20 @@
+# VisDrone2019-DET in Ultralytics YOLO layout (labels verified against the
+# RAW VisDrone csv annotations: correct per-image normalisation, class ids
+# remapped to a contiguous 0-based range, ignored/other regions dropped).
+path: /home/chandan/munna/datasets/visdrone_yolo12
+train: images/train
+val: images/val
+test: images/test-dev
+
+nc: 10
+names:
+  0: pedestrian
+  1: person
+  2: bicycle
+  3: car
+  4: van
+  5: truck
+  6: tricycle
+  7: awning-tricycle
+  8: bus
+  9: motor
