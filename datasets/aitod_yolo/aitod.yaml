@@ -1,0 +1,16 @@
+# AI-TOD (tiny aerial objects, horizontal boxes), Ultralytics YOLO layout.
+# Annotations: AI-TOD v2 (the corrected official release).
+path: /home/chandan/munna/datasets/aitod_yolo
+train: images/train
+val: images/val
+test: images/test
+nc: 8
+names:
+  0: airplane
+  1: bridge
+  2: storage-tank
+  3: ship
+  4: swimming-pool
+  5: vehicle
+  6: person
+  7: wind-mill

@@ -1,0 +1,16 @@
+path: /home/chandan/munna/datasets/vedai
+train: images/train
+val: images/val
+nc: 11
+names:
+  0: car
+  1: truck
+  2: tractor
+  3: camping-car
+  4: moto
+  5: plane
+  6: van
+  7: other
+  8: pickup
+  9: boat
+  10: big-vehicle
